@@ -1,0 +1,10 @@
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\bin\Debug\Hw2_Simple_Calculator.exe.config
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\bin\Debug\Hw2_Simple_Calculator.exe
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\bin\Debug\Hw2_Simple_Calculator.pdb
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.csproj.AssemblyReference.cache
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.Form1.resources
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.Properties.Resources.resources
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.csproj.GenerateResource.cache
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.exe
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw2_Simple_Calculator\obj\Debug\Hw2_Simple_Calculator.pdb
