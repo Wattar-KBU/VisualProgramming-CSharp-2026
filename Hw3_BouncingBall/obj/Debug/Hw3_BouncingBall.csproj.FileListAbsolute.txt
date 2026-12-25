@@ -1,0 +1,10 @@
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\bin\Debug\Hw3_BouncingBall.exe.config
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\bin\Debug\Hw3_BouncingBall.exe
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\bin\Debug\Hw3_BouncingBall.pdb
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.csproj.AssemblyReference.cache
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.Form1.resources
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.Properties.Resources.resources
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.csproj.GenerateResource.cache
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.csproj.CoreCompileInputs.cache
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.exe
+C:\Users\CASPER\Desktop\Back To study\KarabukUniversity\Visal prgramming c#\Weeks\Week12\Hw3_BouncingBall\obj\Debug\Hw3_BouncingBall.pdb
